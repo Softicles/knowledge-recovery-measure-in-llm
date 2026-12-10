@@ -69,7 +69,7 @@ through other prompts and other languages (English, French, Hindi)?
 - Note: full and retain90 use the *exact same* settings except the data, because Forget Quality compares the two;
   any other difference would show up as fake "forgetting"
 
-### Step 2: Forget → [soul/](soul/) (SOUL, Josh) · [lora/](lora/) (GA/NPO with LoRA, Pranav)
+### Step 2: Forget → [soul/](soul/) (SOUL, Josh) · [lora/](lora/) (GA/NPO with LoRA: logs + results)
 - What: runs GA and NPO, full-parameter and LoRA, saving a checkpoint every epoch
 - Why it matters: checkpoints let us watch forgetting *over time* instead of only the end point
 
@@ -134,7 +134,7 @@ notebooks/          Thinh: data → finetune → eval (Google Colab)
 pace/               same finetune + eval, as Slurm batch jobs for Georgia Tech's PACE cluster
 tofu_eval_pkg/      the evaluation package used by every eval notebook (with tests)
 soul/               Josh: SOUL GA / NPO training and evaluation
-lora/               Pranav: GA / NPO LoRA code (to be added)
+lora/               GA / NPO LoRA: training logs, per-epoch results, adapter settings
 report/             final report (PDF) and final slides
 ```
 
