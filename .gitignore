@@ -1,0 +1,37 @@
+# Model weights and checkpoints: too big for GitHub (> 100 MB), and Llama weights can't be re-shared
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+checkpoint-*/
+llama-3.2-weights/
+multilingual_models/
+*_adapter*/
+
+# Archives (rebuild tofu_eval.zip from tofu_eval_pkg/)
+*.zip
+*.tar
+*.tar.gz
+
+# Generated data and results
+evaluation_runs/
+tofu_multilingual/
+runs/
+hf_cache/
+*.out
+
+# Secrets
+.env
+*.key
+credentials*.json
+service_account*.json
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
